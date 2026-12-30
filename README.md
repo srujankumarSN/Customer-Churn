@@ -181,6 +181,5 @@ These findings can help businesses identify customer segments that warrant furth
 
 MSc Data Science & Business Analysis
 
-EDC Paris Business School
 
 **Areas of Interest:** Data Analytics | Business Intelligence | SQL | Python | Predictive Analytics | Explainable AI
